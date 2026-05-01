@@ -1,0 +1,12 @@
+../Core/Src/main.c:85:6:LEDs_Off	8	static
+../Core/Src/main.c:93:6:LED_ShowNote	16	static
+../Core/Src/main.c:125:6:CS43L22_Init	24	static
+../Core/Src/main.c:200:6:CS43L22_Beep	32	static
+../Core/Src/main.c:304:6:PlayBabyShark	8	static
+../Core/Src/main.c:356:5:main	16	static
+../Core/Src/main.c:416:6:SystemClock_Config	88	static
+../Core/Src/main.c:467:13:MX_I2C1_Init	8	static
+../Core/Src/main.c:501:13:MX_I2S3_Init	8	static
+../Core/Src/main.c:533:13:MX_DMA_Init	16	static
+../Core/Src/main.c:551:13:MX_GPIO_Init	48	static
+../Core/Src/main.c:590:6:Error_Handler	4	static,ignoring_inline_asm
